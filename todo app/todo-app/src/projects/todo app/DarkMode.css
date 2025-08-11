@@ -1,0 +1,50 @@
+/* Dark Mode Styles */
+.todo-container.dark {
+    background-color: #121212;
+    color: #f5f5f5;
+  }
+  
+  .todo-container.dark .heading,
+  .todo-container.dark .datetime {
+    color: #f5f5f5;
+  }
+  
+  .todo-container.dark .todo-class {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+  }
+  
+  .todo-container.dark li span {
+    color: #f5f5f5;
+  }
+  
+  .todo-container.dark form input {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+  } 
+  
+  .todo-container.dark form input::placeholder {
+    color: #fff;
+  }
+  
+  .todo-container.dark .todo-btn {
+    background-color: #007acc;
+    color: white;
+  }
+  
+  .todo-container.dark .todo-btn:hover {
+    background-color: #005f99;
+  }
+  
+  .todo-container.dark .add-btn {
+    background-color: #4caf50;
+  }
+  
+  .todo-container.dark .remove-btn {
+    background-color: #e53935;
+  }
+  
+  .todo-container.dark .todo-clear {
+    background-color: #9c27b0;
+    color: white;
+  }
